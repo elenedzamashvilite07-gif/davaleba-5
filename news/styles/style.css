@@ -1,0 +1,249 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+
+
+/* firago-latin-700-normal */
+@font-face {
+  font-family: 'FiraGO';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(https://cdn.jsdelivr.net/fontsource/fonts/firago@latest/latin-700-normal.woff2) format('woff2'),
+       url(https://cdn.jsdelivr.net/fontsource/fonts/firago@latest/latin-700-normal.woff) format('woff');
+}
+
+
+/* firago-latin-400-normal */
+@font-face {
+  font-family: 'FiraGO';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(https://cdn.jsdelivr.net/fontsource/fonts/firago@latest/latin-400-normal.woff2) format('woff2'),
+       url(https://cdn.jsdelivr.net/fontsource/fonts/firago@latest/latin-400-normal.woff) format('woff');
+}
+
+h1 {
+	margin-top: 54px;
+	margin-left: 52px;
+	color: #30CBC2;
+	font-size: 48px;
+	font-weight: 700;
+	display: inline-block;
+	font-family: inter;
+}
+
+#active {
+	color: #4E6FAE;
+}
+
+a {
+	margin-top: 66px;
+	margin-left: 81px;
+	color: #8D81FF;
+	font-size: 26px;
+	font-weight: 700;
+	display: inline;
+	text-decoration: none;
+	font-family: FiraGo;
+}
+	#purple {
+		width: 1052px;
+		height: 462px;
+		margin-left: 194px;
+		margin-right: 194px;
+		margin-top: 94px;
+		box-sizing: border-box;
+	}
+
+h2 {
+	color: #4E6FAE;
+	font-size: 26px;
+	font-weight: 700;
+	margin-left: 194px;
+	margin-top: 120px;
+	display: inline-block;
+	font-family: FiraGo;
+}
+#xazi {
+	height: 24px;
+	border: 2px;
+	width: 2px;
+	background-color: #5012D5;
+	margin-left: 18px;
+	margin-right: 17px;
+	display: inline-block;
+}
+
+h3 {
+	color: #4E6FAE;
+	font-size: 26px;
+	font-weight: 400;
+	display: inline-block;
+	font-family: FiraGo;
+}
+
+.parent {
+	white-space: normal;
+}
+.box {
+	background-color:#E7E7E7;
+	width: 500px;
+	height: 192px;
+	margin-left: 194px;
+	margin-top: 26px;
+	display: inline-block;
+	padding-top: 21px;
+	padding-left: 23px;
+	vertical-align: top;
+	box-sizing: border-box;
+	font-size: 20px;
+	font-weight: 400;
+	color: #3F4145;
+}
+
+.box img {
+	width: 77px;
+	height: 77px;
+	margin-left: 36px;
+	margin-top: 29px;
+	display: inline-block;
+	vertical-align: top;
+}
+
+.box p {
+	color: #7E8898;
+	width: 335px;
+	 
+	display: inline-block;
+	font-size: 16px;
+	font-weight: 400;
+	padding-left: 37px;
+	padding-top: 21px;
+	box-sizing: border-box;
+	vertical-align: top;
+	font-family: Roboto;
+	line-height: 20px;
+
+}
+
+#h {
+	font-family: Roboto;
+}
+
+.yuti {
+	background-color: #E7E7E7;
+	width: 500px;
+	height: 192px;
+	margin-left: 52px;
+	margin-top: 26px;
+	display: inline-block;
+	
+}
+
+
+.yuti h4 {
+	color: #3F4145;
+	font-size: 20px;
+	font-weight: 400;
+	padding-left: 29px;
+	padding-top: 21px;
+	font-family: Roboto;
+}
+
+.yuti img {
+	width: 89px;
+	height: 89px;
+	padding-top: 23px;
+	padding-left: 38px;
+	vertical-align: top;
+}
+
+.yuti p {
+	color: #7E8898;
+	font-size: 16px;
+	font-weight: 400;
+	box-sizing: border-box;
+	padding-top: 24px;
+	padding-left: 21px;
+	display: inline-block;
+	width: 335px;
+	vertical-align: top;
+	font-family: Roboto;
+	line-height: 20px;
+
+}
+
+#fb {
+	width: 50px;
+	height: 50px;
+	margin-left: 194px;
+	margin-top: 143px;
+}
+
+#line {
+	height: 48px;
+	width: 2px;
+	border: 2px;
+	display: inline-block;
+	background-color: #5012D5;
+	margin-left: 41px;
+	margin-right: 41px;
+	margin-top: 143px;
+}
+
+#yt {
+	width: 71px;
+	height: 49px;
+	margin-top: 143px;
+}
+
+
